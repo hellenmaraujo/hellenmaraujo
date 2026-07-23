@@ -12,7 +12,7 @@
 **Business Intelligence** • **Data Analytics** • **Market Intelligence**  
 **Python** • **Power BI** • **SQL** • **Power Platform**  
 **B.Sc. in Production Engineering** @ FEI  
-**M.Sc. Candidate in Production Engineering** @ UFSCar (ongoing)  
+**Master’s in Artificial Intelligence for Supply Chain** @ UFSCar (ongoing)  
 
 </div>
 
