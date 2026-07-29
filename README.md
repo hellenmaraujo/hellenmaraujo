@@ -8,7 +8,7 @@
 
 **B.Sc. in Production Engineering @FEI**  
 **M.Sc. student in Production Engineering @UFSCar**  
-*Research focus: Artificial Intelligence applied to S&OP and Supply Chain*
+*Research focus: Artificial Intelligence applied to Supply Chain*
 
 </div>
 
