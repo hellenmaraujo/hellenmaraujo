@@ -2,9 +2,9 @@
 
 # Hi, I'm Hellen 🥰
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=FF69B4&center=true&vCenter=true&random=false&width=750&lines=Analytics+%26+Business+Intelligence;Supply+Chain+%26+S%26OP;Pricing+%26+Market+Intelligence;Forecasting+%26+Decision+Support;Data+Automation" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=FF69B4&center=true&vCenter=true&random=false&width=750&lines=Demand+Planning+%26+S%26OP;Supply+Chain+Analytics;Forecasting+%26+Decision+Support;Pricing+%26+Market+Intelligence;Data+Automation" alt="Typing SVG" />
 
-**Python • Power BI • SQL • Supply Chain Analytics • Pricing Intelligence**
+**Demand Planning • S&OP • Python • Power BI • SQL • Microsoft Fabric**
 
 **B.Sc. in Production Engineering @FEI**  
 **M.Sc. student in Production Engineering @UFSCar**  
@@ -30,13 +30,13 @@
 class Hellen:
     def __init__(self):
         self.name = "Hellen Maria"
-        self.role = "Analytics & Business Intelligence Analyst"
+        self.role = "Demand Planning & S&OP Analyst"
         self.background = "Production Engineering"
         self.location = "São Paulo, Brazil 🇧🇷"
 
         self.focus = [
+            "📦 Demand planning, S&OP & S&OE end to end",
             "📊 Business Intelligence & decision support",
-            "📦 Supply Chain, S&OP & demand planning",
             "💰 Pricing & market intelligence",
             "📈 Forecasting, simulation & optimization",
             "⚙️ Data automation & analytical applications"
@@ -79,6 +79,8 @@ class Hellen:
 🕸️&nbsp; BeautifulSoup<br>
 🔁&nbsp; ETL Pipelines<br>
 ⚙️&nbsp; Process Automation<br>
+🔀&nbsp; Power Automate<br>
+📱&nbsp; Power Apps<br>
 🐍&nbsp; Python Scripts<br>
 📑&nbsp; VBA
 </td>
@@ -124,6 +126,7 @@ class Hellen:
 
 | Project | What it delivers | Main Technologies |
 |---------|------------------|-------------------|
+| **Demand Planning System** | Planning app connected to a data lakehouse: demand plan by SKU, channel and month, plan versions, product mappings and scenarios, with Excel export | Python, Microsoft Fabric, SQL |
 | **S&OP Impact Simulator** | Scenario analysis connecting demand, inventory, production, shortages and financial impacts | Python, Flask, Pandas, Plotly |
 | **Demand Forecasting for S&OP** | Statistical and Machine Learning models evaluated with WAPE and integrated with production planning | Python, Scikit-learn, Statsmodels |
 | **Pricing & Market Intelligence** | Competitive price monitoring, technical benchmarking, portfolio movements and market positioning | Power BI, SQL, Python, Selenium |
